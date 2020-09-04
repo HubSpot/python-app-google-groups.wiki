@@ -15,7 +15,8 @@ This app is designed to facilitate self-serve Google Group management from withi
 
 There are a number of different credentials required to get this bot to work. Each of these sections describes how to get those credentials and where to put them.
 
-1. Creating an LDAP user
-1. Creating a Slack app
-1. Creating a Google service account
-1. Configuring a MySQL database
+1. [Configuring LDAP credentials](Configuring-LDAP-credentials)
+1. [Creating a Google service account](Creating-Google-service-account-credentials)
+1. [Creating a Slack App](Creating-a-Slack-App)
+1. [Configure a web server and database](Configuring-MySQL-and-a-web-server)
+1. [Running in production](Running-the-app-in-production)
