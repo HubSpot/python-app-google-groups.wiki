@@ -1,5 +1,3 @@
-# Configuring MySQL and a web server
-
 ## MySQL Server
 
 The app will happily run on any MySQL 5.7+ compatible database server, including
