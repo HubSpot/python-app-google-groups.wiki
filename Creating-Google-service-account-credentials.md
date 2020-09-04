@@ -1,5 +1,3 @@
-# Creating Google service account credentials
-
 Google Groups uses a domain service account to manage groups through API calls.
 
 ## Steps
