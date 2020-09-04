@@ -1,5 +1,3 @@
-# Configuring LDAP credentials
-
 Google Groups app works with both Microsoft AD servers and OpenLDAP servers. However,
 it requires bind credentials which will allow it to query all user's dn, proxyAddresses,
 SAMAccountName, displayName, and mail fields.
