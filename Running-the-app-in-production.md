@@ -1,5 +1,3 @@
-# Running the app in production
-
 Once you have all the values set in the config.json you are ready to run it in production!
 It's recommended to use a SystemD service to run the app, as this will cover automatically
 running the migrations before running the app, creating the necessary state folders, and
