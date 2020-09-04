@@ -1,5 +1,3 @@
-# Google Groups Slack App
-
 This app is designed to facilitate self-serve Google Group management from within Slack. Its features include:
 
 - Private (protected) and Public (unprotected) groups.
