@@ -1,5 +1,3 @@
-# Creating a Slack App
-
 To add the app to your workspace, you will need to create a Slack App for it.
 This page covers the required permission scopes and where to find the values
 for the app configuration.
